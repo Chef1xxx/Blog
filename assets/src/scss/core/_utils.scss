@@ -1,0 +1,76 @@
+@for $i from 2 through 25 {
+  .msp-#{$i} {
+    margin-left: #{$i}px !important;
+  }
+
+  .mep-#{$i} {
+    margin-right: #{$i}px !important;
+  }
+
+  .mtp-#{$i} {
+    margin-top: #{$i}px !important;
+  }
+
+  .mbp-#{$i} {
+    margin-bottom: #{$i}px !important;
+  }
+}
+
+@for $i from 3 through 6 {
+  .msp-#{$i*10} {
+    margin-left: #{$i*10}px !important;
+  }
+
+  .mep-#{$i*10} {
+    margin-right: #{$i*10}px !important;
+  }
+
+  .mtp-#{$i*10} {
+    margin-top: #{$i*10}px !important;
+  }
+
+  .mbp-#{$i*10} {
+    margin-bottom: #{$i*10}px !important;
+  }
+}
+
+.section-top-50 {
+  padding-top: 50px;
+}
+
+.section-bottom-50 {
+  padding-bottom: 50px;
+}
+
+.section-top-100 {
+  padding-top: 100px;
+}
+
+.section-bottom-100 {
+  padding-bottom: 100px;
+}
+
+.section-top-150 {
+  padding-top: 150px;
+}
+
+.section-bottom-150 {
+  padding-bottom: 150px;
+}
+
+.section-top-200 {
+  padding-top: 200px;
+}
+
+.section-bottom-200 {
+  padding-bottom: 200px;
+}
+
+.cursor-pointer {
+  cursor: pointer !important;
+}
+
+// Общие стили для секций
+.section {
+  padding: 80px 0;
+}

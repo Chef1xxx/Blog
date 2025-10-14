@@ -1,0 +1,20 @@
+{
+	"customSyntax": "postcss-scss",
+	"extends": [
+		"stylelint-config-standard-scss",
+		"stylelint-config-prettier"
+	],
+	"plugins": [
+		"stylelint-scss",
+		"stylelint-order"
+	],
+	"rules": {
+		"no-descending-specificity": null,
+		"selector-class-pattern": null,
+		"order/properties-alphabetical-order": null,
+		"font-family-no-missing-generic-family-keyword": null,
+		"property-no-vendor-prefix": null,
+		"value-no-vendor-prefix": null,
+		"at-rule-no-vendor-prefix": null
+	}
+}

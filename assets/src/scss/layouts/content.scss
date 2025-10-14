@@ -1,0 +1,47 @@
+.main {
+  padding-top: 161px;
+}
+
+.page-top {
+  background-color: #212529;
+  border-bottom: 5px solid #cccccc;
+  padding: 12px 0;
+  position: relative;
+  text-align: left;
+
+  .page-title {
+    color: #ffffff;
+    display: inline-block;
+    margin: 0;
+    position: relative;
+    letter-spacing: -0.05em;
+    text-transform: none;
+    z-index: 2;
+    font-size: 30px;
+    font-weight: 400;
+
+    &:not(.b-none):after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      left: 0;
+      border-bottom: 5px solid $brand-red;
+      bottom: -32px;
+    }
+  }
+
+  .container {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+}
+
+.page-content {
+  padding-top: 50px;
+}
+
+@media (max-width: 991px) {
+  .main {
+    padding-top: 124px;
+  }
+}

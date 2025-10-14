@@ -1,0 +1,102 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.bg-gray {
+  background-color: rgb(244 246 248) !important;
+}
+
+.img-fluid {
+  width: 100%;
+  height: auto;
+}
+
+.title {
+  margin-bottom: 40px;
+
+  &__subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666666;
+    margin-top: 10px;
+  }
+
+  &--center {
+    text-align: center;
+  }
+}
+
+.btn {
+  font-size: 14px;
+  text-transform: uppercase;
+  overflow: hidden;
+  border-radius: 2px;
+  position: relative;
+  z-index: 1;
+  padding: 10px 20px;
+}
+
+.btn-primary {
+  background: $brand-red;
+  border-color: $brand-red;
+  color: #fff;
+
+  &:hover,
+  &:focus,
+  &:active {
+    background: $brand-red-dark;
+    border-color: $brand-red-dark;
+    color: #fff;
+  }
+}
+
+.btn-outline-primary {
+  background: transparent;
+  border-color: $brand-red;
+  color: $brand-red;
+
+  &:hover,
+  &:focus,
+  &:active {
+    background: $brand-red-dark;
+    border-color: $brand-red-dark;
+  }
+}
+
+.submitting {
+  .wpcf7-spinner {
+    position: absolute;
+    top: calc(50% - 20px);
+    left: calc(50% - 36px);
+  }
+
+  &::before {
+    position: absolute;
+    content: "";
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    background: #0000007d;
+    opacity: .85;
+  }
+}
+
+.btn-loading {
+  background: $brand-red !important;
+  border-color: $brand-red !important;
+  color: #fff;
+
+  i {
+    animation-name: spin;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    display: inline-block;
+
+    &:before {
+      content: '\e834';
+    }
+  }
+}

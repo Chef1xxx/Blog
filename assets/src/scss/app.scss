@@ -1,0 +1,28 @@
+@import '@splidejs/splide/css';
+@import "~magnific-popup/dist/magnific-popup";
+
+@import "core/variables";
+@import "core/mixins";
+
+@import "core/bootstrap";
+@import "core/utils";
+@import "core/core";
+@import "core/owl";
+@import "core/magnific";
+
+@import "fonts/fontello";
+@import "fonts/stylesheet";
+
+@import "components/category-slider";
+@import "components/list-reviews";
+@import "components/last-products";
+
+@import "layouts/header";
+@import "layouts/footer";
+@import "layouts/content";
+
+@import "pages/index";
+
+@import "woocommerce/products";
+@import "woocommerce/single";
+@import "woocommerce/catalog";

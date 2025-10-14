@@ -1,0 +1,49 @@
+.splide-category {
+  &__image {
+    width: auto;
+    height: 203px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: auto;
+      transition: transform .5s ease;
+    }
+  }
+
+  &__title {
+    color: #383838;
+    font-size: 18px;
+    font-weight: 400;
+    display: block;
+    margin-top: 15px;
+  }
+
+  &__item {
+    text-align: center;
+    text-decoration: none;
+    display: block;
+
+    &:hover {
+      .splide-category__image {
+        img {
+          transform: scale(1.2);
+        }
+      }
+
+      .splide-category__title {
+        color: #cc1e24;
+      }
+    }
+  }
+}
+
+
+@media handheld,
+only screen and (max-width: 991px) {
+  .splide-category {
+    &__image {
+      height: initial;
+    }
+  }
+}

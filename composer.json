@@ -1,0 +1,20 @@
+{
+    "name": "chef1x/blog",
+    "license": "MIT",
+    "type": "wordpress-theme",
+	"version": "1.0.0",
+    "authors": [
+        {
+            "name": "chef1x"
+        }
+    ],
+    "minimum-stability": "stable",
+	"autoload": {
+		"psr-4": { "ArkMoto\\": "./inc" },
+		"files": [ "./inc/Helpers.php" ]
+	},
+    "require": {},
+    "config": {
+        "optimize-autoloader": true
+    }
+}

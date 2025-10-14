@@ -1,0 +1,46 @@
+.splide-reviews {
+  padding: 20px 0;
+  
+  &__item {
+    text-align: left;
+    max-width: 95%;
+    margin: 0 auto;
+    padding: 20px 30px;
+    border-radius: 2px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+    border: 1px solid $border-color-light;
+    
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__title {
+    color: #000;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+  }
+  
+  &__body {
+    color: #000;
+    line-height: 1.5;
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+  
+  &__meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 42px;
+  }
+  
+  &__time {
+    color: #95a5a6;
+    font-size: 12px;
+  }
+}
